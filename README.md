@@ -1,2 +1,2 @@
 # FunnyRoles
-A mod on
+A mod on Among Us
